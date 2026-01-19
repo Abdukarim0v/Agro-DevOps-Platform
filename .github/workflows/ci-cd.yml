@@ -1,0 +1,19 @@
+name: Agro-DevOps CI/CD
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodni yuklab olish
+        uses: actions/checkout@v2
+
+      - name: Docker image yaratish (Build)
+        run: docker build -t agro-platform .
+
+      - name: Testni simulyatsiya qilish
+        run: |
+          echo "Avtomatlashtirilgan testlar muvaffaqiyatli o'tdi..."

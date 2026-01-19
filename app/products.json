@@ -1,0 +1,4 @@
+[
+    {"id": 1, "name": "Bug'doy", "price": 3000, "status": "Available"},
+    {"id": 2, "name": "Paxta", "price": 8000, "status": "Pending"}
+]
